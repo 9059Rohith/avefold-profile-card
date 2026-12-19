@@ -41,8 +41,8 @@ Reference: `design-reference.png`. Render: `desktop-light.png`, captured from th
 
 Intentional implementation differences: system fonts ensure offline portability; icons are consistently outlined; the bio can remain on one line on wide screens; the monogram uses native text/CSS rather than a raster asset. The concept is a reference, not submission evidence. No material clipping or layout defect remained in the inspected browser states.
 
-## Submission status
+## Public deployment verification
 
-All non-ambiguous required text fields and the professional details were filled in the AveFold form using the user's confirmed Codex email. Optional organization-email, experience-years, and public-project-link fields were left blank rather than invented. The feedback field contains a two-sentence build/test summary.
+Live URL: https://rohith-avefold-profile.vercel.app/
 
-The form's Submit validation rejected the missing required screenshot. **The application has not been submitted.** The missing artifact is a genuine screenshot of the actual Codex interface, prompt, completion reply, and device date/time. `desktop-light.png` and the generated design reference cannot replace this evidence.
+The public HTTPS deployment was opened in a real browser. Switching to dark mode and reloading retained the selected theme. The application source is unchanged from the tested single-file version. The demo video is a captioned walkthrough assembled from the actual desktop screenshot, not a continuous interaction recording.
